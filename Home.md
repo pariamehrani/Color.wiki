@@ -1,3 +1,5 @@
+A network of hue-selective neurons modeling hue representation in V4.
+
 The color model is implemented in TarzaNN. Before running the model, TarzaNN must be properly installed. The color model can be found in the "examples/color_model". In the color model directory, the shell script, "run_color_model.sh", provides a usage example for running the code. 
 
 * NOTE that the input image is assumed to be converted to LMS cone activations. Refer to the paper for the code to be employed for this conversion. 
